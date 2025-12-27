@@ -1,0 +1,7 @@
+{
+  "name": "StoryFlow Shorts",
+  "description": "A high-fidelity vertical video generator that creates synchronized cinematic shorts from text using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
